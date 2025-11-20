@@ -1,0 +1,64 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 20px;
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+/* Encabezado */
+header {
+    background: linear-gradient(135deg, #6aa6f8, #3d7be0);
+    padding: 20px;
+    text-align: center;
+    color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Navegación */
+nav a {
+    margin: 0 12px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    transition: opacity .3s ease;
+}
+
+nav a:hover {
+    opacity: 0.8;
+}
+
+/* Formularios */
+form {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #d4d4d4;
+    border-radius: 10px;
+    max-width: 500px;
+    margin: 30px auto;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+form input, form textarea, form select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+form button {
+    background: #3d7be0;
+    color: #fff;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background .3s ease;
+}
+
+form button:hover {
+    background: #2f63b8;
+}
